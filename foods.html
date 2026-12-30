@@ -1,0 +1,188 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Welcome to Hamna Foods</title>
+    <link rel="stylesheet" href="./fstyle.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<header>
+    <nav class="navbar">
+        <h2>Hamna Foods</h2>
+
+        <button class="menu-toggle" aria-label="Toggle menu">☰</button>
+
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#clients">Our Clients</a></li>
+            <li><a href="#contact">Contact Us</a></li>
+        </ul>
+    </nav>
+</header>
+
+<!-- HOME -->
+<section class="home" id="home">
+    <div class="home-content">
+        <h1>Welcome to Hamna Food Store</h1>
+
+        <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Delectus, vel numquam consectetur accusamus.</p>
+
+        <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Velit ipsam magnam voluptas, rerum in vitae!</p>
+
+        <a href="#services" class="btn">Order Now</a>
+    </div>
+</section>
+
+<!-- SERVICES -->
+<section class="services" id="services">
+    <h1>Our Services</h1>
+
+    <div class="services-image">
+        <img src="./assets/services-reference.webp.jpeg"
+             alt="Our Food Services">
+    </div>
+</section>
+
+<!-- ABOUT -->
+<section class="about" id="about">
+
+    <h1>About Us</h1>
+
+    <div class="about-container">
+
+        <div class="about-img">
+            <img src="./assets/clients-background.webp.jpeg"
+                 alt="Fresh Food">
+        </div>
+
+        <div class="about-text">
+            <h2>About Me</h2>
+            <h3>I'm Hamna</h3>
+
+            <p>
+                Hello! My name is Hamna. I love creativity
+                and making beautiful things. Welcome to
+                my website!
+            </p>
+
+            <h2>About Hamna Foods</h2>
+
+            <p>
+                Welcome to Hamna Foods. Our aim is to
+                provide delicious food and a wonderful
+                food experience. We believe that good
+                food brings happiness to everyone.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<!-- OUR CLIENTS -->
+<section class="clients" id="clients">
+    <h1>Our Clients</h1>
+
+    <div class="clients-bg">
+        <img src="./assets/client-apple.webp.jpeg" alt="Apple">
+        <img src="./assets/client-microsoft.webp.jpeg" alt="Microsoft">
+        <img src="./assets/client-hp.webp.jpeg" alt="HP">
+        <img src="./assets/client-skype.webp.jpeg" alt="Skype">
+    </div>
+</section>
+
+<!-- CONTACT -->
+
+
+
+<section class="contact" id="contact">
+
+    <div class="order-wrapper">
+
+        <div class="order-info">
+            <span class="small-title">HAMNA FOODS</span>
+
+            <h1>Delicious Food,<br>
+                Happy Moments!</h1>
+
+            <p>
+                Welcome to Hamna Foods!
+                Fresh food, amazing taste and
+                a wonderful experience.
+                Place your order today!
+            </p>
+
+            <div class="food-highlight">
+                <span>🍔</span>
+                <span>🍕</span>
+                <span>🍟</span>
+                <span>🥪</span>
+            </div>
+
+            <h3>Order Your Favourite Food!</h3>
+        </div>
+
+        <div class="order-form-card">
+
+            <h2>Contact Us</h2>
+            
+
+            <form id="orderForm">
+
+                <label>Your Name</label>
+                <input type="text"
+                    id="customerName"
+                    placeholder="Enter your name"
+                    required>
+
+                <label>Select Your Food</label>
+                <select id="foodItem" required>
+                    <option value="">Choose your food</option>
+                    <option>Burger</option>
+                    <option>Pizza</option>
+                    <option>Sandwich</option>
+                    <option>Fries</option>
+                    <option>Other</option>
+                </select>
+
+                <label>Quantity</label>
+                <input type="number"
+                    id="quantity"
+                    min="1"
+                    placeholder="Enter quantity"
+                    required>
+
+                <label>Special Instructions</label>
+                <textarea id="message"
+                    placeholder="Any special instructions?"></textarea>
+
+                <button type="submit">
+                    Place My Order →
+                </button>
+
+                <p id="orderMessage"></p>
+
+            </form>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- FOOTER -->
+<footer>
+    <p>© 2026 Hamna Foods. All Rights Reserved.</p>
+</footer>
+
+<script src="./food.js"></script>
+
+</body>
+</html>

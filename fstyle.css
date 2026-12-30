@@ -1,0 +1,773 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 75px;
+}
+
+body {
+    font-family: Arial, sans-serif;
+}
+
+/* NAVBAR */
+
+header {
+    background: #999;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.navbar {
+    min-height: 65px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 5%;
+}
+
+.navbar h2 {
+    color: white;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+}
+
+.nav-links a:hover {
+    color: #7e171b;
+}
+
+.menu-toggle {
+    display: none;
+    border: none;
+    background: none;
+    color: white;
+    font-size: 28px;
+    cursor: pointer;
+}
+
+/* HOME */
+
+.home {
+    min-height: 550px;
+    background:
+        linear-gradient(#0005, #0005),
+        url("./assets/home-hero.webp.jpeg") center/cover no-repeat;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+    padding: 30px 20px;
+}
+
+.home-content {
+    max-width: 750px;
+}
+
+.home h1 {
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+
+.home p {
+    line-height: 1.7;
+    margin-bottom: 15px;
+}
+
+.btn {
+    display: inline-block;
+    background: #a52b30;
+    color: white;
+    padding: 12px 30px;
+    margin-top: 15px;
+    text-decoration: none;
+    border-radius: 6px;
+}
+
+.btn:hover {
+    background: #74191e;
+}
+
+/* SERVICES */
+
+.services {
+    padding: 60px 5%;
+    text-align: center;
+    background: white;
+}
+
+.services h1,
+.about h1,
+.clients h1 {
+    font-size: 35px;
+    margin-bottom: 35px;
+}
+
+.services-image {
+    max-width: 1000px;
+    margin: auto;
+}
+
+.services-image img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+/* ABOUT */
+
+.about {
+    padding: 70px 5%;
+    background: #f5eeee;
+}
+
+.about h1 {
+    text-align: center;
+}
+
+.about-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 40px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.about-img img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.about-text h2 {
+    margin-bottom: 15px;
+    color: #8d292e;
+}
+
+.about-text h3 {
+    margin-bottom: 12px;
+}
+
+.about-text p {
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+/* CLIENTS */
+
+
+/* OUR CLIENTS SECTION */
+
+.clients {
+    padding: 80px 5%;
+    text-align: center;
+
+    background:
+    linear-gradient(rgba(255,255,255,0.78),
+                    rgba(255,255,255,0.78)),
+    url("assets/clients-background.webp.jpeg");
+
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+.clients h1 {
+    font-size: 38px;
+    color: #292020;
+    margin-bottom: 15px;
+    position: relative;
+}
+
+.clients h1::after {
+    content: "";
+    display: block;
+    width: 90px;
+    height: 4px;
+    background: #a52b30;
+    margin: 15px auto 40px;
+    border-radius: 10px;
+}
+
+.clients-bg {
+    max-width: 1100px;
+    margin: auto;
+
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+    align-items: center;
+}
+
+.clients-bg img {
+    width: 100%;
+    height: 180px;
+
+    object-fit: contain;
+    padding: 22px;
+
+    background: white;
+    border: 1px solid #eee;
+    border-radius: 18px;
+
+    box-shadow: 0 5px 20px rgba(0,0,0,0.10);
+
+    transition: all 0.4s ease;
+}
+
+.clients-bg img:hover {
+    transform: translateY(-12px) scale(1.04);
+    box-shadow: 0 12px 25px rgba(0,0,0,0.18);
+}
+
+
+/* CONTACT */
+
+
+/* CONTACT US SECTION */
+
+
+/* PREMIUM CONTACT SECTION */
+
+.contact {
+    min-height: 650px;
+
+    background:
+    linear-gradient(rgba(25, 12, 10, 0.72),
+                    rgba(25, 12, 10, 0.72)),
+    url("assets/contact-background.webp.jpeg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 65px 5%;
+}
+
+.order-wrapper {
+    max-width: 1100px;
+    width: 100%;
+
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 55px;
+}
+
+/* LEFT SIDE */
+
+.order-info {
+    color: white;
+}
+
+.small-title {
+    display: inline-block;
+    color: #ffb0a4;
+    letter-spacing: 4px;
+    font-size: 14px;
+    font-weight: bold;
+    margin-bottom: 22px;
+}
+
+.order-info h1 {
+    font-size: 45px;
+    line-height: 1.25;
+    margin-bottom: 22px;
+}
+
+.order-info p {
+    font-size: 17px;
+    line-height: 1.8;
+    color: #eee;
+    max-width: 430px;
+}
+
+.food-highlight {
+    display: flex;
+    gap: 15px;
+    margin: 30px 0;
+}
+
+.food-highlight span {
+    background: rgba(255,255,255,0.15);
+    padding: 12px;
+    border-radius: 12px;
+    font-size: 27px;
+}
+
+.order-info h3 {
+    color: #ffb0a4;
+    font-size: 22px;
+}
+
+/* RIGHT SIDE FORM */
+
+.order-form-card {
+    background: #fffaf5;
+    padding: 35px;
+    border-radius: 20px;
+
+    box-shadow: 0 15px 40px rgba(0,0,0,0.3);
+}
+
+.order-form-card h2 {
+    color: #92282d;
+    font-size: 29px;
+    margin-bottom: 8px;
+}
+
+.form-subtitle {
+    color: #777;
+    margin-bottom: 25px;
+}
+
+#orderForm {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+#orderForm label {
+    font-size: 14px;
+    font-weight: bold;
+    color: #403333;
+    margin-top: 8px;
+}
+
+#orderForm input,
+#orderForm select,
+#orderForm textarea {
+    width: 100%;
+    padding: 13px 15px;
+    border: 1px solid #e1d4ce;
+    border-radius: 9px;
+    background: white;
+    font-size: 15px;
+    outline: none;
+    font-family: Arial, sans-serif;
+}
+
+#orderForm input:focus,
+#orderForm select:focus,
+#orderForm textarea:focus {
+    border-color: #a52b30;
+    box-shadow: 0 0 5px #a52b3040;
+}
+
+#orderForm textarea {
+    height: 85px;
+    resize: vertical;
+}
+
+#orderForm button {
+    background: #a52b30;
+    color: white;
+    border: none;
+    padding: 15px;
+    border-radius: 9px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 12px;
+    transition: 0.3s;
+}
+
+#orderForm button:hover {
+    background: #751b20;
+    transform: translateY(-3px);
+}
+
+#orderMessage {
+    color: #267a39;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media(max-width: 768px) {
+
+    .contact {
+        padding: 45px 20px;
+    }
+
+    .order-wrapper {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .order-info {
+        text-align: center;
+    }
+
+    .order-info h1 {
+        font-size: 34px;
+    }
+
+    .order-info p {
+        margin: auto;
+    }
+
+    .food-highlight {
+        justify-content: center;
+    }
+
+    .order-form-card {
+        padding: 25px 20px;
+    }
+
+    .order-form-card h2 {
+        font-size: 25px;
+    }
+}
+
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 768px) {
+
+    .clients {
+        background-attachment: scroll;
+        padding: 55px 5%;
+    }
+
+    .clients h1 {
+        font-size: 30px;
+    }
+
+    .clients-bg {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 15px;
+    }
+     
+    .clients-bg img {
+        height: 140px;
+        padding: 15px;
+    }
+
+    .contact {
+        min-height: 320px;
+        background-position: center;
+    }
+
+    .contact-text h1 {
+        font-size: 34px;
+    }
+}
+
+
+/* FOOTER */
+
+footer {
+    background: #222;
+    color: white;
+    text-align: center;
+    padding: 22px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .nav-links {
+        display: none;
+        position: absolute;
+        top: 65px;
+        left: 0;
+        width: 100%;
+        background: #999;
+        flex-direction: column;
+        padding: 20px;
+        gap: 20px;
+    }
+
+    .nav-links.open {
+        display: flex;
+    }
+
+    .home h1 {
+        font-size: 29px;
+    }
+
+    .about-container {
+        grid-template-columns: 1fr;
+    }
+
+    .about-img img {
+        height: 280px;
+    }
+
+    .clients-bg {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .services h1,
+    .about h1,
+    .clients h1 {
+        font-size: 28px;
+    }
+
+}
+
+@media (max-width: 400px) {
+
+    .navbar h2 {
+        font-size: 19px;
+    }
+
+    .home h1 {
+        font-size: 25px;
+    }
+
+    .clients-bg {
+        gap: 10px;
+    }
+
+    .clients-bg img {
+        height: 120px;
+    }
+
+}
+
+/* FOOD ORDER FORM */
+
+.contact {
+    min-height: 650px;
+    background:
+    linear-gradient(rgba(0,0,0,0.65), rgba(0,0,0,0.65)),
+    url("assets/contact-background.webp.jpeg")
+    center/cover no-repeat;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 50px 20px;
+}
+
+.contact-container {
+    width: 100%;
+    max-width: 550px;
+    background: rgba(255,255,255,0.95);
+    padding: 35px;
+    border-radius: 18px;
+    text-align: center;
+    box-shadow: 0 10px 30px #0005;
+}
+
+.contact-container h1 {
+    color: #92282d;
+    font-size: 30px;
+    margin-bottom: 12px;
+}
+
+.contact-container p {
+    margin-bottom: 22px;
+    line-height: 1.6;
+}
+
+#orderForm {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+#orderForm input,
+#orderForm select,
+#orderForm textarea {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 15px;
+    outline: none;
+}
+
+#orderForm input:focus,
+#orderForm select:focus,
+#orderForm textarea:focus {
+    border-color: #a52b30;
+}
+
+#orderForm textarea {
+    height: 100px;
+    resize: vertical;
+}
+
+#orderForm button {
+    padding: 14px;
+    background: #a52b30;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#orderForm button:hover {
+    background: #74191e;
+}
+
+#orderMessage {
+    color: green;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+@media(max-width: 500px) {
+    .contact-container {
+        padding: 22px;
+    }
+
+    .contact-container h1 {
+        font-size: 24px;
+    }
+}
+
+/* CONTACT SECTION FINAL FIX */
+
+.contact {
+    min-height: auto;
+    padding: 35px 5%;
+
+    background:
+    linear-gradient(rgba(0,0,0,0.40),
+                    rgba(0,0,0,0.40)),
+    url("assets/contact-background.webp.jpeg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.order-wrapper {
+    max-width: 1100px;
+    width: 100%;
+    gap: 35px;
+    align-items: center;
+}
+
+/* FORM SIZE */
+
+.order-form-card {
+    padding: 22px 28px;
+    border-radius: 18px;
+}
+
+.order-form-card h2 {
+    font-size: 26px;
+    margin-bottom: 5px;
+}
+
+.form-subtitle {
+    margin-bottom: 12px;
+}
+
+#orderForm {
+    gap: 6px;
+}
+
+#orderForm label {
+    margin-top: 5px;
+    font-size: 13px;
+}
+
+#orderForm input,
+#orderForm select {
+    padding: 10px 13px;
+    height: 42px;
+}
+
+#orderForm textarea {
+    height: 60px;
+    padding: 10px 13px;
+}
+
+#orderForm button {
+    display: block;
+    width: 100%;
+    padding: 13px;
+    margin-top: 8px;
+    background: #a52b30;
+    color: white;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#orderForm button:hover {
+    background: #751b20;
+    transform: translateY(-2px);
+}
+
+/* MOBILE */
+
+@media(max-width: 768px) {
+
+    .contact {
+        padding: 35px 18px;
+    }
+
+    .order-wrapper {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .order-info h1 {
+        font-size: 32px;
+    }
+
+    .order-form-card {
+        padding: 22px 18px;
+    }
+}
+
+/* REMOVE ORDER FORM CARD BACKGROUND */
+
+.order-form-card {
+    background: transparent;
+    box-shadow: none;
+    border: none;
+    border-radius: 0;
+    padding: 22px 28px;
+}
+
+.order-form-card h2 {
+    color: white;
+}
+
+.order-form-card .form-subtitle {
+    color: white;
+}
+
+#orderForm label {
+    color: white;
+}
